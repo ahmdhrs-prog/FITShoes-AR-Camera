@@ -1,0 +1,99 @@
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>WebAR Try-On | FITShoes AR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+
+        body {
+            margin: 0;
+            background: black;
+            font-family: 'Segoe UI', sans-serif;
+            overflow: hidden;
+        }
+
+        video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        /* OVERLAY SEPATU */
+        .shoe {
+            position: fixed;
+            bottom: 25%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 80px;
+            border-radius: 40px;
+            background: rgba(255,255,255,0.35);
+            border: 2px dashed white;
+            backdrop-filter: blur(6px);
+            z-index: 2;
+        }
+
+        /* INFO */
+        .info {
+            position: fixed;
+            bottom: 120px;
+            width: 100%;
+            text-align: center;
+            color: #00e6c3;
+            z-index: 3;
+            font-size: 14px;
+        }
+
+        /* BUTTON */
+        .btn {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            color: black;
+            border: none;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            font-size: 24px;
+            z-index: 4;
+        }
+
+    </style>
+</head>
+<body>
+
+<video id="camera" autoplay playsinline></video>
+
+<div class="shoe"></div>
+
+<div class="info">
+    Arahkan kamera ke kaki Anda<br>
+    <small>Estimasi ukuran sedang diproses...</small>
+</div>
+
+<button class="btn">📸</button>
+
+<script>
+    const video = document.getElementById('camera');
+
+    navigator.mediaDevices.getUserMedia({
+        video: { facingMode: "environment" },
+        audio: false
+    })
+    .then(stream => {
+        video.srcObject = stream;
+    })
+    .catch(err => {
+        alert("Kamera tidak dapat diakses");
+        console.error(err);
+    });
+</script>
+
+</body>
+</html>

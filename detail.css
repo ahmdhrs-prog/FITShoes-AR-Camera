@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0b1c24;
+    color: #fff;
+}
+
+/* TOPBAR */
+.topbar {
+    padding: 20px 40px;
+    background: linear-gradient(135deg, #08151c, #0f2b36);
+}
+
+.topbar h1 span {
+    color: #00e6c3;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* PRODUCT */
+.product {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+}
+
+/* IMAGE */
+.image-box {
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.image {
+    width: 100%;
+    height: 320px;
+    border-radius: 14px;
+}
+
+.placeholder {
+    background: linear-gradient(135deg, #1b3a44, #2c5364);
+}
+
+/* INFO */
+.info h2 {
+    font-size: 26px;
+}
+
+.store {
+    color: #c6f4ed;
+    margin: 6px 0 14px;
+}
+
+.price {
+    font-size: 22px;
+    color: #00e6c3;
+    margin-bottom: 14px;
+}
+
+.desc {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* SPEC */
+.spec {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.spec div {
+    background: rgba(255,255,255,0.08);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* AR BUTTON */
+.ar-btn {
+    padding: 14px;
+    width: 100%;
+    border-radius: 14px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00e6c3, #00bfa6);
+    color: #003b34;
+}
+
+/* BENEFIT */
+.benefit {
+    margin-top: 50px;
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.benefit h3 {
+    margin-bottom: 14px;
+}
+
+.benefit ul {
+    list-style: none;
+}
+
+.benefit li {
+    margin-bottom: 8px;
+    color: #c6f4ed;
+}
